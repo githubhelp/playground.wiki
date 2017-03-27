@@ -1,5 +1,5 @@
 test
 
-hokus2
+hokus
 
-pokus2 
+pokus
